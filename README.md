@@ -2,8 +2,8 @@
 
 **Get a Baylink or build your own:** https://ultraedge.app/wireless
 
-The **UltraEdge Baylink** is an ESP32-C3 module that links an EdgeTX radio running UltraEdge firmware v1.2.2 to the
-UltraEdge app 1.7.1 on an Android phone over Bluetooth. It sits in the radio's external module bay, or is wired to AUX1.
+The **UltraEdge Baylink** is an ESP32-C3 module that links an EdgeTX radio running UltraEdge firmware (v1.2.2 or newer) to the
+UltraEdge app on an Android phone over Bluetooth. It sits in the radio's external module bay, or is wired to AUX1.
 
 **Flash a board:** https://ultraedge.app/flash in Chrome or Edge on a computer, or Chrome on an Android phone. Plug
 in an ESP32-C3 board (4 MB flash) by USB, choose **Module bay** or **AUX1 port**, press Flash. No sign-in. Then
