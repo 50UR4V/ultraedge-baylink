@@ -1,0 +1,63 @@
+{
+  "version": "1.3.1",
+  "git": "7df47432",
+  "staged": "2026-12-30",
+  "source": "fw-1.3.1-7df47432-all-radios",
+  "radios": {
+    "tx16s": {
+      "file": "edgetx-ue-radiomaster-tx16s-v1.3.1.bin",
+      "size": 1692884,
+      "sha256": "5cdc02c41bb30db60ec928206114e0924fc0568c89f74868e7e6412f97bb87c6"
+    },
+    "x10": {
+      "file": "edgetx-ue-frsky-x10-v1.3.1.bin",
+      "size": 1693780,
+      "sha256": "77594840751a7bc46097cbb0e9ad0930339a78cf4d7f43e2840064406df989a5"
+    },
+    "x10express": {
+      "file": "edgetx-ue-frsky-x10express-v1.3.1.bin",
+      "size": 1678960,
+      "sha256": "fe6c5a27a5b74992179180f8b1489a8eef9e153e5c8ecd25f44a3f77600815a5"
+    },
+    "x12s": {
+      "file": "edgetx-ue-frsky-x12s-v1.3.1.bin",
+      "size": 1694672,
+      "sha256": "78eef36435bd1d67273bbbfe764fb9d64e0e4449e016673da8a289dc87c0abbf"
+    },
+    "t15": {
+      "file": "edgetx-ue-jumper-t15-v1.3.1.bin",
+      "size": 1694876,
+      "sha256": "6755267bfe25d22063f84ffb0b248c51ef669b74b4d9786d4e502b99397ab3a6"
+    },
+    "t16": {
+      "file": "edgetx-ue-jumper-t16-v1.3.1.bin",
+      "size": 1685880,
+      "sha256": "8c72918b43636b1501e6c059c2dc4badbffb9e4e9d67905d6d5c5ccd5c04ef81"
+    },
+    "t18": {
+      "file": "edgetx-ue-jumper-t18-v1.3.1.bin",
+      "size": 1685316,
+      "sha256": "0c050aecbb8b0d532518a0c24aec11ea583870c11fcc9d86a08d9ffd9cbd98b5"
+    },
+    "f16": {
+      "file": "edgetx-ue-fatfish-f16-v1.3.1.bin",
+      "size": 1685624,
+      "sha256": "ad974a4dc296670166ae2640c46f391f5d31cff9d2905ae1048eaf59a1463e75"
+    },
+    "v16": {
+      "file": "edgetx-ue-helloradiosky-v16-v1.3.1.bin",
+      "size": 1698784,
+      "sha256": "4ca117a8922f85fe4a3027f6d7dda2513f6b47f50f5084ba7fa19e260928cf40"
+    },
+    "pl18u": {
+      "file": "edgetx-ue-flysky-pl18u-v1.3.1.bin",
+      "size": 1648420,
+      "sha256": "2b3d9a6356475a2ad4ab33c00db9f6c93f461c77d2fffb4d75749d19977511b3"
+    },
+    "nb4p": {
+      "file": "edgetx-ue-flysky-nb4p-v1.3.1.bin",
+      "size": 1645264,
+      "sha256": "1cdb9a8f321b4472b93f1d1514bb988aff60a9728101fd35307ac5c61e3c31f5"
+    }
+  }
+}

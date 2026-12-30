@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Update your radio · UltraEdge</title>
+<link rel="stylesheet" href="flasher.css">
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">UltraEdge · Chrome or Edge on a computer</p>
+  <h1>Update the radio's firmware</h1>
+  <p id="unsupported" class="note error" hidden>This browser has no WebUSB. Use Chrome or Edge on a computer.</p>
+
+  <section class="panel">
+    <h2><span class="num">1</span> Firmware</h2>
+    <p id="releaseInfo" class="note" aria-live="polite">Looking for the current UltraEdge release…</p>
+    <p id="fileInfo" class="fact" aria-live="polite"></p>
+    <details id="ownFile">
+      <summary>Use a file from this computer instead</summary>
+      <p>Pick an UltraEdge <code>.bin</code> for this radio. Clear the choice to go back to the release.</p>
+      <input type="file" id="file" accept=".bin">
+      <button id="clearFile" class="btn small" hidden>Use the release again</button>
+    </details>
+  </section>
+
+  <section class="panel">
+    <h2><span class="num">2</span> Radio</h2>
+    <div id="switchedOn" hidden><!-- shown with ?bench: release firmware has no restart request (UE_ENTER_UPDATE off, ADR-0077) -->
+    <p><strong>Radio switched on:</strong> plug it in, choose USB mode Serial (VCP), then restart it into update mode. The radio asks you to hold ENTER.</p>
+    <button id="restart" class="btn">Restart into update mode</button>
+    <p id="restartInfo" class="note" aria-live="polite"></p>
+    </div>
+    <p><strong>Radio switched off:</strong> plug it in (the screen stays off), then connect. Nothing is written in this step.</p>
+    <button id="connect" class="btn">Connect and identify</button>
+    <p id="radioInfo" class="fact" aria-live="polite"></p>
+  </section>
+
+  <section class="panel">
+    <h2><span class="num">3</span> Update</h2>
+    <p id="verdict" class="note" aria-live="polite">Connect the radio first.</p>
+    <label id="unknownRow" class="check" hidden><input type="checkbox" id="unknownOk"> The radio's flash names no radio. I confirm the file above is for this radio.</label>
+    <button id="flash" class="btn primary" disabled>Update radio</button>
+    <div id="progress" hidden>
+      <p id="phase" class="fact" aria-live="polite"></p>
+      <progress id="bar" max="1" value="0"></progress>
+      <p id="keepIn" class="note warn">Keep the cable in and this page open until it says done.</p>
+      <p id="hiddenTab" class="note warn" hidden>Stay on this tab until it says done. In the background the browser can slow the update down or stop it.</p>
+    </div>
+    <p id="result" class="note" aria-live="assertive"></p>
+  </section>
+
+  <details class="panel">
+    <summary>Diagnostics</summary>
+    <button id="copyLog" class="btn small">Copy log</button>
+    <pre id="log"></pre>
+  </details>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
