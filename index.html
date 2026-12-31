@@ -9,21 +9,27 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Baylink flasher · UltraEdge</title>
 <meta name="description" content="Flash the UltraEdge Baylink firmware onto an ESP32-C3 board from your browser.">
+<meta name="theme-color" content="#0c1114">
 <link rel="canonical" href="https://ultraedge.app/flash/">
 <link rel="icon" href="assets/ultraedge-mark.webp">
+<link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="flasher.css?v=1.0.3">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="https://ultraedge.app/" aria-label="UltraEdge home"><img src="assets/ultraedge-mark.webp" width="38" height="38"
-      alt=""><span>UltraEdge<small>YOUR RADIO. MORE POSSIBILITIES.</small></span></a>
+<a class="skip" href="#main">Skip to content</a>
+<!-- brand:header -->
+<header class="site-header"><div class="wrap header-row"><a class="brand" href="https://ultraedge.app/"><img src="assets/ultraedge-mark.webp" width="38" height="38" alt=""><span>UltraEdge<small>YOUR RADIO. MORE POSSIBILITIES.</small></span></a><nav class="nav" aria-label="Main"><a href="https://ultraedge.app/radios">Radios</a><a href="https://ultraedge.app/wireless">Wireless</a><a href="https://ultraedge.app/ultrasim">UltraSim</a><a href="https://ultraedge.app/guides">Guides</a><a href="https://github.com/50UR4V/UltraEdge-app/blob/main/UserManual/README.md">Manual</a><a href="https://ultraedge.app/help">Help</a></nav><div class="header-actions"><a class="button small" href="https://ultraedge.app/#get-started">Get started</a><details class="menu"><summary aria-label="Menu">Menu <span aria-hidden="true">☰</span></summary><nav class="menu-panel" aria-label="Main"><a href="https://ultraedge.app/radios">Radios<small>Does it work with my radio?</small></a><a href="https://ultraedge.app/wireless">Wireless<small>Get a Baylink: lose the cable</small></a><a href="https://ultraedge.app/ultrasim">UltraSim<small>Fly a sim with your radio's sticks</small></a><a href="https://ultraedge.app/guides">Guides<small>How-tos for EdgeTX pilots</small></a><a href="https://github.com/50UR4V/UltraEdge-app/blob/main/UserManual/README.md">Manual<small>The full user manual</small></a><a href="https://ultraedge.app/help">Help<small>Quick start, FAQ, report a bug</small></a></nav></details></div></div></header>
+<!-- /brand:header -->
+<main id="main">
+<section class="tool-hero wrap">
+  <div>
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span>BAYLINK FLASHER</div>
+    <h1>Flash your <em>Baylink.</em></h1>
+    <p class="lead">Put the UltraEdge firmware on your Baylink. No sign-in.</p>
   </div>
-</header>
-<main class="wrap">
-  <div class="eyebrow"><span class="dot" aria-hidden="true"></span>BAYLINK FLASHER</div>
-  <h1>Flash your <em>Baylink.</em></h1>
-  <p class="lead">Put the UltraEdge firmware on your Baylink. No sign-in.</p>
+  <figure class="hero-photo"><img src="assets/baylink-800.webp" width="800" height="510" alt="Two Baylink modules in teal UltraEdge shells"></figure>
+</section>
+<div class="wrap tool">
 
   <section class="card notice" id="before">
     <h2>Before you start</h2>
@@ -143,25 +149,60 @@
     </details>
   </section>
 
-</main>
-<footer class="site-footer wrap">
-  <div>
-    <a class="brand" href="https://ultraedge.app/">UltraEdge</a>
+  <div class="fineprint">
     <p>This page talks to the board only from your browser; nothing about it is sent anywhere.</p>
     <p>The Baylink firmware is proprietary software, supplied as a binary under the <a href="https://github.com/50UR4V/ultraedge-baylink/blob/main/LICENSE">UltraEdge firmware licence</a>, for use
       with the UltraEdge app. © 2026 Sourav Karmakar. All rights reserved.</p>
-    <p>FrSky, RadioMaster, ExpressLRS and other product names are trademarks of their respective owners.</p>
+    <nav aria-label="Baylink">
+      <a href="https://github.com/50UR4V/UltraEdge-app/blob/main/UserManual/16-wireless.md">Wireless manual</a>
+      <a href="https://github.com/50UR4V/ultraedge-baylink/blob/main/LICENSE">Firmware licence</a>
+      <a href="https://github.com/50UR4V/ultraedge-baylink/blob/main/OPEN-SOURCE-NOTICES.md">Open-source notices</a>
+    </nav>
   </div>
-  <nav aria-label="Footer">
-    <a href="https://ultraedge.app/">UltraEdge app</a>
-    <a href="https://ultraedge.app/ultraedge/privacy">Privacy</a>
-    <a href="https://ultraedge.app/ultraedge/delete-account">Delete account</a>
-    <a href="https://github.com/50UR4V/UltraEdge-app/blob/main/UserManual/16-wireless.md">Wireless manual</a>
-    <a href="https://github.com/50UR4V/ultraedge-baylink/blob/main/LICENSE">Firmware licence</a>
-    <a href="https://github.com/50UR4V/ultraedge-baylink/blob/main/OPEN-SOURCE-NOTICES.md">Open-source notices</a>
-    <a href="https://github.com/50UR4V/UltraEdge-app/issues">Support</a>
-  </nav>
-</footer>
+</div>
+</main>
+<!-- brand:footer -->
+<footer class="site-footer wrap">
+<div class="footer-links">
+<div><h2>APP &amp; FIRMWARE</h2><ul>
+<li><a href="https://play.google.com/store/apps/details?id=com.ultraedge.companion">App on Google Play</a></li>
+<li><a href="https://play.google.com/apps/testing/com.ultraedge.companion">Join the beta</a></li>
+<li><a href="https://github.com/50UR4V/UltraEdge-app/blob/main/QUICK-START.md">Quick start</a></li>
+<li><a href="https://ultraedge.app/radios">Supported radios</a></li>
+<li><a href="https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.1">Firmware download</a></li>
+</ul></div>
+<div><h2>WIRELESS &amp; MOUNTS</h2><ul>
+<li><a href="https://ultraedge.app/wireless">Get a Baylink</a></li>
+<li><a href="https://ultraedge.app/wireless#diy">Build your own Baylink</a></li>
+<li><a href="https://ultraedge.app/flash/">Baylink flasher</a></li>
+<li><a href="https://github.com/50UR4V/ultraedge-mounts">Phone mounts</a></li>
+<li><a href="https://github.com/50UR4V/ultraedge-firmware-builder">Firmware builder</a></li>
+</ul></div>
+<div><h2>LEARN</h2><ul>
+<li><a href="https://ultraedge.app/guides">All guides</a></li>
+<li><a href="https://github.com/50UR4V/UltraEdge-app/blob/main/UserManual/README.md">User manual</a></li>
+<li><a href="https://ultraedge.app/ultrasim">UltraSim</a></li>
+<li><a href="https://ultraedge.app/flight-logs">Flight logs and 3D replay</a></li>
+<li><a href="https://ultraedge.app/find-a-crashed-model">Find a crashed model</a></li>
+<li><a href="https://ultraedge.app/guides/flying-wing-setup">Flying wing setup</a></li>
+<li><a href="https://ultraedge.app/voice-callouts">Voice call-outs</a></li>
+<li><a href="https://ultraedge.app/ultraradar">UltraRadar</a></li>
+<li><a href="https://ultraedge.app/backup">Back up your models</a></li>
+<li><a href="https://ultraedge.app/edgetx-companion-android">EdgeTX Companion on Android</a></li>
+<li><a href="https://github.com/50UR4V/UltraEdge-app/blob/main/CHANGELOG.md">Changelog</a></li>
+<li><a href="https://github.com/50UR4V/ue-protocol">UE Protocol</a></li>
+<li><a href="https://ultraedge.app/vision">The bigger idea</a></li>
+</ul></div>
+<div><h2>HELP</h2><ul>
+<li><a href="https://ultraedge.app/help">Help and support</a></li>
+<li><a href="https://github.com/50UR4V/UltraEdge-app/issues">Report a bug on GitHub</a></li>
+<li><a href="https://github.com/sponsors/50UR4V">Sponsor</a></li>
+<li><a href="https://github.com/50UR4V/UltraEdge-app">UltraEdge on GitHub</a></li>
+<li><a href="https://github.com/50UR4V/edgetx-ue">Firmware source</a></li>
+</ul></div>
+</div>
+<div><a class="brand" href="https://bampi2k.com/">A project by Bampi2k ↗</a><p>UltraEdge for EdgeTX radios. Android companion app and firmware.</p><p>Google Play and the Google Play logo are trademarks of Google LLC.</p></div><nav aria-label="Legal"><a href="https://ultraedge.app/ultraedge/privacy">Privacy</a><a href="https://ultraedge.app/ultraedge/delete-account">Delete account</a><a href="https://ultraedge.app/ultraedge/licenses">Licence notices</a><a href="https://ultraedge.app/help">Support</a></nav><p class="footer-trademark">FrSky, RadioMaster, ExpressLRS and other product names are trademarks of their respective owners.</p></footer>
+<!-- /brand:footer -->
 <script type="module" src="flasher.js?v=1.0.3"></script>
 </body>
 </html>

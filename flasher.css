@@ -1,53 +1,18 @@
-/* UltraEdge Baylink flasher. Same tokens and components as ultraedge.app (merged.css, 2026-11-16): dark only,
-   Arial, teal accent, 7px buttons, 12px panels, eyebrow labels. */
-:root {
-  color-scheme: dark;
-  --bg: #0c1114;
-  --panel: #121b20;
-  --band: #10181c;
-  --text: #f2f5f4;
-  --muted: #b3c2c7;
-  --teal: #8ce7cc;
-  --teal-hover: #acffe9;
-  --on-teal: #0c211c;
-  --line: #2c3d44;
-  --warn: #f0c27a;
-  --error: #ff8f86;
-  font-family: Arial, Helvetica, sans-serif;
-  font-synthesis: none;
-  background: var(--bg);
-  color: var(--text);
-}
-* { box-sizing: border-box; }
+/* The site look (tokens, header, nav, footer, type) is assets/site.css, copied from ultraedge.app by
+   scripts/flasher-brand.py. Only what this tool adds belongs here, and only inside <main>. */
+:root { --teal-hover: #acffe9; --on-teal: #0c211c; --band: #10181c; --warn: #f0c27a; --error: #ff8f86; }
 [hidden] { display: none !important; }
-body { margin: 0; background: var(--bg); }
-a { color: inherit; }
-p { margin-top: 0; line-height: 1.65; color: var(--muted); }
-em { font-style: normal; color: var(--teal); }
-strong { color: var(--text); }
-a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
-  outline: 3px solid var(--teal); outline-offset: 4px;
-}
-.wrap { max-width: 1320px; margin-inline: auto; padding-inline: 48px; }
+main strong, main code { color: var(--text); }
+main :is(button, input, summary):focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
 
-/* header (ultraedge.app .site-header) */
-.site-header { border-bottom: 1px solid var(--line); background: rgba(12, 17, 20, 0.96); }
-.header-row { display: flex; align-items: center; justify-content: space-between; min-height: 96px; gap: 24px; }
-.brand { display: flex; align-items: center; gap: 11px; font-size: 20px; font-weight: 700; letter-spacing: -0.03em;
-  text-decoration: none; }
-.brand img { width: 38px; height: 38px; }
-.brand small { display: block; font-size: 9px; font-weight: 500; letter-spacing: 0.17em; color: var(--muted); margin-top: 5px; }
+.tool-hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; padding-block: 52px 44px; }
+.tool-hero h1 { font-size: clamp(38px, 4.6vw, 62px); margin-bottom: 20px; }
+.tool-hero .lead { font-size: 18px; max-width: 520px; margin-bottom: 0; }
+.hero-photo img { width: 100%; border: 1px solid var(--line); border-radius: 14px; }
+.tool { max-width: 956px; padding-bottom: 60px; }
 
-/* page */
-main.wrap { max-width: 860px; padding-block: 56px 40px; }
-.eyebrow { font-size: 11px; letter-spacing: 0.18em; font-weight: 700; color: var(--muted); margin-bottom: 22px;
-  display: flex; align-items: center; gap: 9px; }
-.dot { display: inline-block; background: var(--teal); width: 6px; height: 6px; border-radius: 50%; }
-h1, h2 { font-weight: 600; letter-spacing: -0.055em; line-height: 1.05; margin-top: 0; }
-h1 { font-size: clamp(40px, 5vw, 60px); margin-bottom: 22px; }
-h2 { font-size: 22px; letter-spacing: -0.025em; margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
-.lead { font-size: 16px; max-width: 620px; margin-bottom: 36px; }
-.small { font-size: 13px; color: var(--muted); line-height: 1.6; }
+.tool h2 { font-size: 22px; letter-spacing: -0.025em; margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
+.tool .small { font-size: 13px; color: var(--muted); line-height: 1.6; }
 
 /* panels (ultraedge.app .requirements-card) */
 .card { border: 1px solid var(--line); border-radius: 12px; padding: 28px; background: var(--panel); margin: 0 0 18px; }
@@ -66,17 +31,17 @@ h2 { font-size: 22px; letter-spacing: -0.025em; margin-bottom: 16px; display: fl
 .choice:has(input:checked) { border-color: var(--teal); box-shadow: inset 0 0 0 1px var(--teal); }
 .choice input { margin-top: 3px; accent-color: var(--teal); }
 .choice strong { font-size: 15px; }
-.warn { color: var(--warn); margin: 16px 0 0; font-size: 13px; }
+.tool .warn { color: var(--warn); margin: 16px 0 0; font-size: 13px; }
 
 /* buttons (ultraedge.app .button / .primary / .secondary) */
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 20px 0 0; }
-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 18px;
+.tool .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 20px 0 0; }
+.tool button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 18px;
   min-height: 48px; border-radius: 7px; font: 700 13px Arial, Helvetica, sans-serif; cursor: pointer;
   border: 1px solid var(--line); background: transparent; color: var(--text); transition: background 0.15s, color 0.15s; }
-button:hover:not(:disabled) { background: var(--band); }
-button.primary { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
-button.primary:hover:not(:disabled) { background: var(--teal-hover); }
-button:disabled { opacity: 0.4; cursor: not-allowed; }
+.tool button:hover:not(:disabled) { background: var(--band); }
+.tool button.primary { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
+.tool button.primary:hover:not(:disabled) { background: var(--teal-hover); }
+.tool button:disabled { opacity: 0.4; cursor: not-allowed; }
 
 .status { margin: 14px 0 0; min-height: 1.5em; font-size: 14px; color: var(--muted); }
 .status.ok { color: var(--teal); }
@@ -86,12 +51,9 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
 .fill { height: 100%; width: 0; background: var(--teal); transition: width 0.2s; }
 .progress .small { margin-top: 8px; }
 
-/* details (ultraedge.app FAQ summary with + / −) */
-details { border-top: 1px solid var(--line); margin-top: 22px; }
-summary { cursor: pointer; list-style: none; position: relative; padding: 16px 36px 4px 0; font-size: 14px; color: var(--text); }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; position: absolute; right: 4px; top: 12px; color: var(--teal); font-size: 20px; }
-details[open] > summary::after { content: "−"; }
+.tool details { border-top: 1px solid var(--line); margin-top: 22px; }
+.tool summary { padding: 16px 36px 4px 0; font-size: 14px; }
+.tool summary:after { right: 4px; top: 12px; font-size: 20px; }
 .check { display: flex; gap: 10px; align-items: center; margin: 12px 0 6px; font-size: 14px; color: var(--text); }
 .check input { accent-color: var(--teal); }
 .card.log { padding-block: 6px 18px; }
@@ -104,22 +66,17 @@ details[open] > summary::after { content: "−"; }
 .done { border-color: var(--teal); }
 .done h2 { color: var(--teal); }
 
-/* footer (ultraedge.app .site-footer) */
-.site-footer { padding-block: 35px 40px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap;
-  align-items: flex-start; justify-content: space-between; gap: 20px; }
-.site-footer .brand { font-size: 15px; }
-.site-footer p { font-size: 11px; max-width: 640px; margin: 8px 0 0; }
-.site-footer nav { display: flex; gap: 24px; font-size: 11px; flex-wrap: wrap; }
-.site-footer nav a { text-decoration: none; }
-.site-footer a:hover { color: var(--teal); }
+#update-test { margin-top: 18px; }
 
-@media (max-width: 1000px) { .wrap { padding-inline: 30px; } }
-@media (max-width: 720px) {
-  .wrap { padding-inline: 16px; }
-  .header-row { min-height: 76px; }
-  .brand img { width: 35px; height: 35px; }
-  main.wrap { padding-block: 36px 24px; }
+/* what the page and the firmware are, above the site footer */
+.fineprint { margin-top: 34px; }
+.fineprint p { font-size: 12px; margin-bottom: 8px; }
+.fineprint nav { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 12px; margin-top: 14px; }
+.fineprint a { text-decoration: underline; text-underline-offset: 4px; }
+.fineprint a:hover { color: var(--teal); }
+
+@media (max-width: 760px) {
+  .tool-hero { grid-template-columns: 1fr; gap: 26px; padding-block: 34px 30px; }
+  .tool-hero .lead { font-size: 16px; }
   .card { padding: 20px; }
-  .site-footer { display: block; }
-  .site-footer nav { gap: 18px; margin-block: 22px 0; }
 }

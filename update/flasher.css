@@ -1,32 +1,49 @@
-/* Radio flasher bench prototype. Tokens copied from web/flasher/flasher.css (ultraedge.app: dark, Arial, teal). */
-:root { color-scheme: dark; --bg:#0c1114; --panel:#121b20; --text:#f2f5f4; --muted:#b3c2c7; --teal:#8ce7cc;
-  --teal-hover:#acffe9; --on-teal:#0c211c; --line:#2c3d44; --warn:#f0c27a; --error:#ff8f86;
-  font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); }
-* { box-sizing: border-box; }
+/* The site look (tokens, header, nav, footer, type) is assets/site.css, copied from ultraedge.app by
+   scripts/flasher-brand.py. Only what this tool adds belongs here, and only inside <main>. */
+:root { --teal-hover: #acffe9; --on-teal: #0c211c; --band: #10181c; --warn: #f0c27a; --error: #ff8f86; }
 [hidden] { display: none !important; }
-body { margin: 0; }
-.wrap { max-width: 760px; margin-inline: auto; padding: 40px 24px 80px; }
-h1 { font-size: 34px; letter-spacing: -0.03em; margin: 6px 0 28px; }
-h2 { font-size: 18px; margin: 0 0 10px; display: flex; align-items: center; gap: 10px; }
-p { margin: 0 0 12px; line-height: 1.6; color: var(--muted); }
-strong, code { color: var(--text); }
-.eyebrow { font-size: 11px; letter-spacing: 0.17em; text-transform: uppercase; color: var(--teal); margin: 0; }
-.num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line);
-  font-size: 13px; color: var(--teal); }
-.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 22px; margin-bottom: 16px; }
-.btn { font: inherit; font-weight: 700; padding: 11px 18px; border-radius: 7px; border: 1px solid var(--line);
-  background: transparent; color: var(--text); cursor: pointer; }
-.btn:hover:not(:disabled) { border-color: var(--teal); }
+main strong, main code { color: var(--text); }
+main :is(button, input, summary):focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+
+.tool-hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; padding-block: 52px 44px; }
+.tool-hero h1 { font-size: clamp(38px, 4.6vw, 62px); margin-bottom: 20px; }
+.tool-hero .lead { font-size: 18px; max-width: 520px; margin-bottom: 0; }
+.tool-hero .works { font-size: 13px; margin: 16px 0 0; }
+.tool-hero .hero-product { padding: 0; max-width: 480px; margin-inline: auto; }
+.tool-hero .product-orbit { width: 84%; left: 8%; top: 50%; transform: translateY(-50%); }
+.tool { max-width: 956px; padding-bottom: 80px; }
+
+.tool h2 { font-size: 22px; letter-spacing: -0.025em; margin-bottom: 14px; display: flex; align-items: center; gap: 12px; }
+.tool p { margin-bottom: 12px; }
+.num { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--teal);
+  color: var(--teal); font-size: 13px; font-weight: 700; letter-spacing: 0; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 28px; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 14px 18px; border-radius: 7px; cursor: pointer;
+  font: 700 13px Arial, Helvetica, sans-serif; border: 1px solid var(--line); background: transparent; color: var(--text); }
+.btn:hover:not(:disabled) { background: var(--band); border-color: var(--teal); }
 .btn.primary { background: var(--teal); color: var(--on-teal); border-color: var(--teal); }
 .btn.primary:hover:not(:disabled) { background: var(--teal-hover); }
 .btn:disabled { opacity: 0.4; cursor: not-allowed; }
-.btn.small { padding: 6px 12px; font-size: 13px; margin: 12px 0; }
-.btn:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
-.fact { color: var(--text); margin-top: 12px; white-space: pre-line; overflow-wrap: anywhere; }
+.btn.small { min-height: 40px; padding: 10px 14px; margin: 12px 0; }
+.tool .fact { color: var(--text); margin-top: 12px; white-space: pre-line; overflow-wrap: anywhere; }
+.tool .fact:empty, .tool .note:empty { margin: 0; }
 .note { margin-top: 4px; }
 .note.ok { color: var(--teal); } .note.warn { color: var(--warn); } .note.error { color: var(--error); }
 .check { display: flex; gap: 10px; align-items: flex-start; color: var(--warn); margin-bottom: 14px; line-height: 1.5; }
-progress { width: 100%; height: 10px; accent-color: var(--teal); margin-bottom: 12px; }
-summary { cursor: pointer; font-weight: 700; }
-pre { font-size: 12px; color: var(--muted); white-space: pre-wrap; max-height: 320px; overflow: auto; margin: 0; }
-input[type=file] { color: var(--muted); font: inherit; }
+.tool progress { width: 100%; height: 10px; accent-color: var(--teal); margin-bottom: 12px; }
+.tool summary { padding: 14px 36px 0 0; font-size: 14px; }
+.tool summary:after { top: 9px; }
+.panel details { border-top: 1px solid var(--line); margin-top: 18px; }
+.panel details p { margin-top: 12px; }
+.tool details.panel { padding-block: 16px; }
+.tool details.panel > summary { padding-block: 4px; }
+.tool details.panel > summary:after { top: 0; }
+.tool pre { font-size: 12px; color: var(--muted); white-space: pre-wrap; max-height: 320px; overflow: auto; margin: 0; }
+.tool input[type=file] { color: var(--muted); font: inherit; max-width: 100%; }
+
+@media (max-width: 760px) {
+  .tool-hero { grid-template-columns: 1fr; gap: 26px; padding-block: 34px 30px; }
+  .tool-hero .lead { font-size: 16px; }
+  .panel { padding: 20px; }
+}
+#switchedOn { margin-bottom: 20px; }
