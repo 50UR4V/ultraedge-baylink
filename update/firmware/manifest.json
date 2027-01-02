@@ -1,63 +1,63 @@
 {
-  "version": "1.3.1",
-  "git": "7df47432",
-  "staged": "2026-12-30",
-  "source": "fw-1.3.1-7df47432-all-radios",
+  "version": "1.3.2",
+  "git": "b2547ae2",
+  "staged": "2027-01-02",
+  "source": "fw-1.3.2-b2547ae2-all-radios",
   "radios": {
     "tx16s": {
-      "file": "edgetx-ue-radiomaster-tx16s-v1.3.1.bin",
-      "size": 1692884,
-      "sha256": "5cdc02c41bb30db60ec928206114e0924fc0568c89f74868e7e6412f97bb87c6"
+      "file": "edgetx-ue-radiomaster-tx16s-v1.3.2.bin",
+      "size": 1700612,
+      "sha256": "4d0d22247da98024d760e81c31c3d435489e8be2ceeb9f8cd1047c2462969d41"
     },
     "x10": {
-      "file": "edgetx-ue-frsky-x10-v1.3.1.bin",
-      "size": 1693780,
-      "sha256": "77594840751a7bc46097cbb0e9ad0930339a78cf4d7f43e2840064406df989a5"
+      "file": "edgetx-ue-frsky-x10-v1.3.2.bin",
+      "size": 1701564,
+      "sha256": "59d5ea959b102c33e641770d8dffce6434e26b54c1c9be3a4f018b7bd06bfcde"
     },
     "x10express": {
-      "file": "edgetx-ue-frsky-x10express-v1.3.1.bin",
-      "size": 1678960,
-      "sha256": "fe6c5a27a5b74992179180f8b1489a8eef9e153e5c8ecd25f44a3f77600815a5"
+      "file": "edgetx-ue-frsky-x10express-v1.3.2.bin",
+      "size": 1686616,
+      "sha256": "a7b2149adf1c556f1818d5723f604413dfa3e6d4f5c0b2142d88457623717722"
     },
     "x12s": {
-      "file": "edgetx-ue-frsky-x12s-v1.3.1.bin",
-      "size": 1694672,
-      "sha256": "78eef36435bd1d67273bbbfe764fb9d64e0e4449e016673da8a289dc87c0abbf"
+      "file": "edgetx-ue-frsky-x12s-v1.3.2.bin",
+      "size": 1702456,
+      "sha256": "b585793b361ce7eac027fc49104773116be7e2f328c68a00fa9513a914bbe4ca"
     },
     "t15": {
-      "file": "edgetx-ue-jumper-t15-v1.3.1.bin",
-      "size": 1694876,
-      "sha256": "6755267bfe25d22063f84ffb0b248c51ef669b74b4d9786d4e502b99397ab3a6"
+      "file": "edgetx-ue-jumper-t15-v1.3.2.bin",
+      "size": 1702596,
+      "sha256": "9ec1c7eec17696b53c4594073cb17db4c3c22e47e36aa0704ed360152ce4b4f0"
     },
     "t16": {
-      "file": "edgetx-ue-jumper-t16-v1.3.1.bin",
-      "size": 1685880,
-      "sha256": "8c72918b43636b1501e6c059c2dc4badbffb9e4e9d67905d6d5c5ccd5c04ef81"
+      "file": "edgetx-ue-jumper-t16-v1.3.2.bin",
+      "size": 1693664,
+      "sha256": "745026962186737472d61e4f538ad17d822e7adb9649182e5ebe1eaaa63c01b9"
     },
     "t18": {
-      "file": "edgetx-ue-jumper-t18-v1.3.1.bin",
-      "size": 1685316,
-      "sha256": "0c050aecbb8b0d532518a0c24aec11ea583870c11fcc9d86a08d9ffd9cbd98b5"
+      "file": "edgetx-ue-jumper-t18-v1.3.2.bin",
+      "size": 1693100,
+      "sha256": "0e58b221a0c9b1fbca65cb9bd530dcb9fe0da54f33aebed7e2de3a469d8f643a"
     },
     "f16": {
-      "file": "edgetx-ue-fatfish-f16-v1.3.1.bin",
-      "size": 1685624,
-      "sha256": "ad974a4dc296670166ae2640c46f391f5d31cff9d2905ae1048eaf59a1463e75"
+      "file": "edgetx-ue-fatfish-f16-v1.3.2.bin",
+      "size": 1693408,
+      "sha256": "19a318230e980334bcfe6583e4e963dbb59e3ad9ca1ad796497c112ed6337d9e"
     },
     "v16": {
-      "file": "edgetx-ue-helloradiosky-v16-v1.3.1.bin",
-      "size": 1698784,
-      "sha256": "4ca117a8922f85fe4a3027f6d7dda2513f6b47f50f5084ba7fa19e260928cf40"
+      "file": "edgetx-ue-helloradiosky-v16-v1.3.2.bin",
+      "size": 1706568,
+      "sha256": "e920e5251c177f11cf62da059bfc56039a1116020e4a24a6cee9d2f19b038c9d"
     },
     "pl18u": {
-      "file": "edgetx-ue-flysky-pl18u-v1.3.1.bin",
-      "size": 1648420,
-      "sha256": "2b3d9a6356475a2ad4ab33c00db9f6c93f461c77d2fffb4d75749d19977511b3"
+      "file": "edgetx-ue-flysky-pl18u-v1.3.2.bin",
+      "size": 1656020,
+      "sha256": "bcb72c0145bb93a1d3742847940983e7ba7180e48ed388852f59107c75367dd4"
     },
     "nb4p": {
-      "file": "edgetx-ue-flysky-nb4p-v1.3.1.bin",
-      "size": 1645264,
-      "sha256": "1cdb9a8f321b4472b93f1d1514bb988aff60a9728101fd35307ac5c61e3c31f5"
+      "file": "edgetx-ue-flysky-nb4p-v1.3.2.bin",
+      "size": 1652864,
+      "sha256": "437f9254aaa4050181ec187a023f6831fcb01c5f1224b48d2971803d00883b1f"
     }
   }
 }
